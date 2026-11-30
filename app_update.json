@@ -1,11 +1,11 @@
 {
-  "version_code": 96,
-  "version_name": "3.0.6",
-  "apk_url": "https://github.com/emdmotiur/musafir-data/releases/download/v3.0.6/Musafir.v3.0.6.apk",
-  "sha256": "fc4f0beb4af1f4b92f325ffb1b94809bcef9796d6db3b2cfb01098a999ef8ff4",
-  "file_size_bytes": 10903985,
-  "published_at": "2026-11-30",
+  "version_code": 116,
+  "version_name": "3.2.6",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.2.6/Musafir.v3.2.6.apk",
+  "sha256": "1af3d7a90e6747bce5fb5337e643357cdc6054aa41e673234f5d318466463b17",
+  "file_size_bytes": 11114647,
+  "published_at": "2026-12-01",
   "force_update": false,
-  "release_notes_bn": "• ৯৯ নামের সেটিংস থেকে ‘শব্দে শব্দে অর্থ’ মেনু রিমুভ এবং বাংলা উচ্চারণ ও অনুবাদ বন্ধ থাকলে বামে ক্রমিক নম্বর, মাঝে আরবি ও ডানে অডিও বাটনসহ সমান স্পেসিং লেআউট\n• হোম স্ক্রিনের ৪টি উইজেটের পিকার মিনি ভিউ (প্রিভিউ) ফিক্স করা হয়েছে\n• দোয়া ও ৫ ওয়াক্ত ওযীফা পেজ থেকে সকল অডিও প্লে মেনু ও সিস্টেম সরিয়ে ফেলা হয়েছে",
-  "release_notes_en": "• Removed Word-by-Word menu from 99 Names settings and added balanced single-row compact layout (serial on left, Arabic centered, play button on right with equal top/bottom spacing) when pronunciation and translation are off\n• Fixed blank mini-view previews in the Android Widget Picker for all 4 Musafir widgets\n• Removed all audio playback menus and systems from Dua and 5 Waqt Wazifa pages"
+  "release_notes_bn": "• অরোরা আর্ক উইজেটের লোডিং বার ওপরের বর্ডার ও লেখার ঠিক মাঝখানে সামঞ্জস্য করা হয়েছে",
+  "release_notes_en": "• Centered the Aurora Arc widget loading bar midway between the top border and period text"
 }
