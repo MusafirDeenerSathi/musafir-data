@@ -1,11 +1,11 @@
 {
-  "version_code": 92,
-  "version_name": "3.0.2",
-  "apk_url": "https://github.com/emdmotiur/musafir-data/releases/download/v3.0.2/Musafir.apk",
-  "sha256": "0c59a2183c502889ed5cb7af54f67b7f5b0d4d99eb9a13de9a4882257c544554",
-  "file_size_bytes": 10534803,
+  "version_code": 95,
+  "version_name": "3.0.5",
+  "apk_url": "https://github.com/emdmotiur/musafir-data/releases/download/v3.0.5/Musafir.v3.0.5.apk",
+  "sha256": "5f82b646ab414906dbb8cb2efcc752d1438e9455b115895f184846314ba9c6ca",
+  "file_size_bytes": 10564698,
   "published_at": "2026-11-30",
   "force_update": false,
-  "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
-  "release_notes_en": "• Updated to Musafir v3.0.2 with latest improvements and fixes"
+  "release_notes_bn": "• ৯৯ নামের সেটিংস থেকে বাংলা উচ্চারণ ও অর্থ বন্ধ করলে এখন সেগুলো সঠিকভাবে হাইড হবে\n• নামাজের অটো-সাইলেন্ট (DND) মোডে ফোনের মূল কল রিংগিং ভলিউম আর জিরো বা কম হবে না; নামাজ শেষে আগের ভলিউম সুরক্ষিত থাকবে\n• ৯৯ নামের হাদিস উদ্ধৃতি কার্ড কলাপ্সিবল ও ভয়েস অডিওযুক্ত সকল আরবি দোয়ায় প্লে/পজ বাটন",
+  "release_notes_en": "• Fixed 99 Names Bengali pronunciation and meaning visibility toggles in Settings\n• Protected phone main ringer volume during Prayer DND mode using INTERRUPTION_FILTER_ALARMS and explicit ring volume preservation/restoration\n• Includes collapsible 99 Names Hadith card and Play/Pause Arabic voice buttons on Duas"
 }
