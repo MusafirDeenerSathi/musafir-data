@@ -8,7 +8,7 @@
 ---
 
 ## 1. Acceptance of Terms
-By installing or using Musafir (`com.musafirdeenersathi.app`), you agree to these Terms of Service and our [Privacy Policy](https://github.com/emdmotiur/musafir-data/blob/main/PRIVACY_POLICY.md).
+By installing or using Musafir (`com.musafirdeenersathi.app`), you agree to these Terms of Service and our [Privacy Policy](https://github.com/MusafirDeenerSathi/musafir-data/blob/main/PRIVACY_POLICY.md).
 
 ## 2. Personal & Non-Commercial Use
 Musafir is provided free of charge for personal worship, prayer time tracking, Islamic study, and daily remembrance. You agree not to misuse the application or disrupt any associated public endpoints.

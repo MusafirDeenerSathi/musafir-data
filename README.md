@@ -14,6 +14,6 @@ A privacy-first Islamic companion Android app providing accurate Bangladesh & gl
 - **Optional Private Cloud Backup (Google Drive):** Back up and restore all personal prayer schedules, alarm settings, bookmarks, reminder settings, tasbih counters, and custom mosques directly inside your own hidden Google Drive App Data Folder (`appDataFolder`).
 
 ## Legal & Policies (আইনি তথ্য ও নীতিমালা)
-- **[Privacy Policy (প্রাইভেসি পলিসি)](https://github.com/emdmotiur/musafir-data/blob/main/PRIVACY_POLICY.md)**
-- **[Terms of Service (ব্যবহারের শর্তাবলী)](https://github.com/emdmotiur/musafir-data/blob/main/TERMS_OF_SERVICE.md)**
+- **[Privacy Policy (প্রাইভেসি পলিসি)](https://github.com/MusafirDeenerSathi/musafir-data/blob/main/PRIVACY_POLICY.md)**
+- **[Terms of Service (ব্যবহারের শর্তাবলী)](https://github.com/MusafirDeenerSathi/musafir-data/blob/main/TERMS_OF_SERVICE.md)**
 - **App OTA Manifest:** `app_update.json`

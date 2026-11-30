@@ -4,7 +4,7 @@
 **Application Name:** Musafir (মুসাফির — দ্বীনের সাথী)  
 **Package Name:** `com.musafirdeenersathi.app`  
 **Developer Contact:** [musafirdeenersathi@gmail.com](mailto:musafirdeenersathi@gmail.com)  
-**Application Home Page:** https://github.com/emdmotiur/musafir-data
+**Application Home Page:** https://github.com/MusafirDeenerSathi/musafir-data
 
 ---
 
