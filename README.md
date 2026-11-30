@@ -1,7 +1,7 @@
 # Musafir (মুসাফির — দ্বীনের সাথী)
 
-**Package ID:** `com.musafirdinersathi.app`  
-**Developer Contact:** [nafreny@gmail.com](mailto:nafreny@gmail.com)
+**Package ID:** `com.musafirdeenersathi.app`  
+**Developer Contact:** [musafirdeenersathi@gmail.com](mailto:musafirdeenersathi@gmail.com)
 
 একটি সম্পূর্ণ বাংলা ও ইংরেজি ইসলামিক সহায়িকা অ্যান্ড্রয়েড অ্যাপ — সঠিক নামাজের সময়সূচি, আজান ও জামাত অ্যালার্ম, পবিত্র কুরআনের সূরা, আসমাউল হুসনা (আল্লাহর ৯৯ নাম), মাসনূন দোয়া ও ৫ ওয়াক্ত ওযীফা, কিবলা কম্পাস, নিকটস্থ মসজিদ, তাসবীহ কাউন্টার এবং আপনার নিজস্ব Google Drive-এ নিরাপদ ক্লাউড ব্যাকআপ সুবিধা।
 

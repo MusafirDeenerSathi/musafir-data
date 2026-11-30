@@ -2,8 +2,8 @@
 
 **Effective Date:** November 30, 2026  
 **Application Name:** Musafir (মুসাফির — দ্বীনের সাথী)  
-**Package Name:** `com.musafirdinersathi.app`  
-**Developer Contact:** [nafreny@gmail.com](mailto:nafreny@gmail.com)  
+**Package Name:** `com.musafirdeenersathi.app`  
+**Developer Contact:** [musafirdeenersathi@gmail.com](mailto:musafirdeenersathi@gmail.com)  
 **Application Home Page:** https://github.com/emdmotiur/musafir-data
 
 ---
@@ -31,4 +31,4 @@ Musafir's use and transfer of information received from Google APIs adheres stri
 - You may also revoke Musafir's access at any time from your Google Account permissions page: https://myaccount.google.com/permissions.
 
 ## 6. Contact Us
-If you have any questions regarding this Privacy Policy or your data, contact: **[nafreny@gmail.com](mailto:nafreny@gmail.com)**
+If you have any questions regarding this Privacy Policy or your data, contact: **[musafirdeenersathi@gmail.com](mailto:musafirdeenersathi@gmail.com)**
