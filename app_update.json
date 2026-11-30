@@ -1,11 +1,11 @@
 {
-  "version_code": 116,
-  "version_name": "3.2.6",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.2.6/Musafir.v3.2.6.apk",
-  "sha256": "1af3d7a90e6747bce5fb5337e643357cdc6054aa41e673234f5d318466463b17",
-  "file_size_bytes": 11114647,
+  "version_code": 117,
+  "version_name": "3.2.7",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.2.7/Musafir.v3.2.7.apk",
+  "sha256": "40f82e7e0afea629c477f6120918c863e1fe6c2fdf272452a13264937163bc30",
+  "file_size_bytes": 11114659,
   "published_at": "2026-12-01",
   "force_update": false,
-  "release_notes_bn": "• অরোরা আর্ক উইজেটের লোডিং বার ওপরের বর্ডার ও লেখার ঠিক মাঝখানে সামঞ্জস্য করা হয়েছে",
-  "release_notes_en": "• Centered the Aurora Arc widget loading bar midway between the top border and period text"
+  "release_notes_bn": "• মেনু ও পেজের নাম পরিবর্তন করে 'ঘড়ির কথা' এবং 'ব্যাটারির কথা' করা হয়েছে",
+  "release_notes_en": "• Renamed menu and screen titles to 'ঘড়ির কথা' (Talking Clock) and 'ব্যাটারির কথা' (Battery Talk)"
 }
