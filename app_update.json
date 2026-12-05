@@ -1,11 +1,11 @@
 {
-  "version_code": 117,
-  "version_name": "3.2.7",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.2.7/Musafir.v3.2.7.apk",
-  "sha256": "40f82e7e0afea629c477f6120918c863e1fe6c2fdf272452a13264937163bc30",
-  "file_size_bytes": 11114659,
-  "published_at": "2026-12-01",
+  "version_code": 121,
+  "version_name": "3.3.1",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.1/Musafir.v3.3.1.apk",
+  "sha256": "80c287d8289b41f44db9483295cd8cb92702363393edbbc59f539b375419af3b",
+  "file_size_bytes": 11095796,
+  "published_at": "2026-12-05",
   "force_update": false,
-  "release_notes_bn": "• মেনু ও পেজের নাম পরিবর্তন করে 'ঘড়ির কথা' এবং 'ব্যাটারির কথা' করা হয়েছে",
-  "release_notes_en": "• Renamed menu and screen titles to 'ঘড়ির কথা' (Talking Clock) and 'ব্যাটারির কথা' (Battery Talk)"
+  "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
+  "release_notes_en": "• Updated to Musafir v3.3.1 with latest improvements and fixes"
 }
