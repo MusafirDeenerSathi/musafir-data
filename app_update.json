@@ -1,13 +1,13 @@
 {
-  "version_code": 124,
-  "version_name": "3.3.4",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.4/Musafir.v3.3.4.apk",
-  "sha256": "11e5285cd635a57e3ab0bec9d076f4889a01b1adbf887f3b07bc75a6afcf8aae",
-  "file_size_bytes": 11097364,
+  "version_code": 125,
+  "version_name": "3.3.5",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.5/Musafir.v3.3.5.apk",
+  "sha256": "c4021de80e4a356b1bf98438f82945f09e6b8d8a58f97b33b37dec0ff2c0f2aa",
+  "file_size_bytes": 11103794,
   "published_at": "2026-12-06",
   "force_update": false,
-  "manifest_sig": "VpPR5PKQZer6i5R2ld84mOEnTH2KLcnZDUKLSsukLM/EyZOTmsL4p9BgyIzXX905Cfd579N2h5dl32W+Y2neK4v3E0s4+EG5jYddmVUXgNghejcwNL7FbeBOc0LZ6gd9semC6RQBbI9H1XRH1KMphVowhgp3Vh1RgqrLiB+88VBcS1PVNXIE0YdX45EGmCRhCAqYl4gZ8MurNm/xN3DunPoAsAc6czv2zf17ezOJaK44oV6/CeQYDI/n3TGXMGD56ffVnEoeuiuuq5uYnl4YjVEyowS/mLUAiDO+/zwPGV0fwjI+7gs2ktP3e5arCXv5ddKUgxHJqJfHsoxZ30DxUg==",
+  "manifest_sig": "BZimMLi5ESIm7bab5U5+QUucKkrQF5imP/rcZlFljg7hC+fPGsZ0H939YVu+/A/tjlhmA9hX6a2SOhdEl3IrFXK2JzdFUtggQp49Pkl1LNYl3FEhh/JZ9RbQE8wiTDgYky+hsy7Q/ns13823mwU9DmP3u8ERb6FdezKYDHLe0WJ31N+5Xq2cYXk2g6pvpdFbDiZPPJgIK2TMcOoQPHTwjevWzWeNK4czb3mX/oKhtQWS9bThDWIo0+1HypRPbbubPOfHxD69+QxjVgXghW5qxGfj+fXEtNHKepU54PaPAis8qLetcgbMUjq0ZnrUXkaiFbbfuK1D6feDT+o4AfGn9w==",
   "manifest_sig_alg": "SHA256withRSA",
-  "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
-  "release_notes_en": "• Updated to Musafir v3.3.4 with latest improvements and fixes"
+  "release_notes_bn": "• নতুন ৩য় থিম যুক্ত করা হয়েছে: টেলিপালস নেভি (ডার্ক) — ডিপ নেভি ব্যাকগ্রাউন্ড (#0B0F17), স্লেট কার্ড ও ইলেকট্রিক ব্লু অ্যাক্সেন্ট, সাথে আসরের সেটিংস ও উন্নত সিকিউরিটি আপগ্রেড",
+  "release_notes_en": "• Added 3rd theme: TelePulse Navy (Dark) with deep navy surfaces (#0B0F17), slate cards, and electric blue accents, along with Asr settings and security upgrades"
 }
