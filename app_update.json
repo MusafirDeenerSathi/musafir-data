@@ -1,13 +1,13 @@
 {
-  "version_code": 127,
-  "version_name": "3.3.7",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.7/Musafir.v3.3.7.apk",
-  "sha256": "3b3cf711cba9b87d9cea81819dcccc14ea581db1f392e8a9a54d7ef599e8d529",
-  "file_size_bytes": 11103794,
+  "version_code": 128,
+  "version_name": "3.3.8",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.8/Musafir.v3.3.8.apk",
+  "sha256": "2e2039674200b4cca3d7ba833c0b50a37070077fd930ccec6465c5366f2f98ab",
+  "file_size_bytes": 11103659,
   "published_at": "2026-12-07",
   "force_update": false,
-  "manifest_sig": "svGnsEuQWY7+pdRnfJvF6rqycjCpQxEnchjGYvA1/U1/MMgkTs81sXD+0xFQ6dJDA1XclgDwfkOIpIuShms82prU8/03SsAsA4SrrwezR70NL6iYpzT+blZc3HB61P2s3dVu1bYSdvsP/SlfvXakWBy0MtcqsNDVS2Dc1ii3yYRI2Xq1w8SloVV2gZ8H0RLMugSgV+lR3MY3ZAGjmrkLmMuWs4b10flLZJnmjiuY2XhVm1L9PkKVb6y/kJfY37CE0GtXzKQVxIulAGoxPn6FB2t9JoaPEGQMz75NUBLwuqrHeXbFh9LoQJdEUL0Oe7IthVafvN22tgJnRuCrcyRUnw==",
+  "manifest_sig": "fcTeMzLlrvj9/l0my8Pxw6dHCMS31SXnaeWTNoqi3J/EKgEGKL0Hw60hHDbA0yhX8M8CJu7qycbSYR7aYCXumlnQEVQaG4V82ewDn8mD4wWoSx+WdMfysEszfkzoni5RE5F3YDpR71S+vdfsj8o7StQ/bmG5gbTgPD/t9cGu3RMpiBXYabQUV2ETnnu42mQhG3BCEzSvy8viky5swOElxTSBNvur/bBDbW/W78BAKt73GMDnVo6DJWGEmxDdVaP7AvjztNuWSlrH3UafjZZemSBsIg8pPC1yY4a5EHL2Mu3snA/FhRF6ioqvTn1X1lDw7nmrqBxiIvXqMz9CNc2TXA==",
   "manifest_sig_alg": "SHA256withRSA",
-  "release_notes_bn": "• স্লেট মিস্ট ম্যাট থিমে হোম পেজের তারিখের দুই লাইনের নিচের হিরো ব্যাকগ্রাউন্ড অ্যাপ ব্যাকগ্রাউন্ড (#121923)-এর সাথে নিখুঁতভাবে মিলিয়ে দেওয়া হয়েছে",
-  "release_notes_en": "• Blended the lower hero scene behind the two date lines seamlessly into #121923 in the Slate Mist Matte theme"
+  "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
+  "release_notes_en": "• Updated to Musafir v3.3.8 with latest improvements and fixes"
 }
