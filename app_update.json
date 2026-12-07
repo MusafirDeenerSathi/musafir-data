@@ -1,13 +1,13 @@
 {
-  "version_code": 125,
-  "version_name": "3.3.5",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.5/Musafir.v3.3.5.apk",
-  "sha256": "c4021de80e4a356b1bf98438f82945f09e6b8d8a58f97b33b37dec0ff2c0f2aa",
+  "version_code": 127,
+  "version_name": "3.3.7",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.7/Musafir.v3.3.7.apk",
+  "sha256": "3b3cf711cba9b87d9cea81819dcccc14ea581db1f392e8a9a54d7ef599e8d529",
   "file_size_bytes": 11103794,
-  "published_at": "2026-12-06",
+  "published_at": "2026-12-07",
   "force_update": false,
-  "manifest_sig": "BZimMLi5ESIm7bab5U5+QUucKkrQF5imP/rcZlFljg7hC+fPGsZ0H939YVu+/A/tjlhmA9hX6a2SOhdEl3IrFXK2JzdFUtggQp49Pkl1LNYl3FEhh/JZ9RbQE8wiTDgYky+hsy7Q/ns13823mwU9DmP3u8ERb6FdezKYDHLe0WJ31N+5Xq2cYXk2g6pvpdFbDiZPPJgIK2TMcOoQPHTwjevWzWeNK4czb3mX/oKhtQWS9bThDWIo0+1HypRPbbubPOfHxD69+QxjVgXghW5qxGfj+fXEtNHKepU54PaPAis8qLetcgbMUjq0ZnrUXkaiFbbfuK1D6feDT+o4AfGn9w==",
+  "manifest_sig": "svGnsEuQWY7+pdRnfJvF6rqycjCpQxEnchjGYvA1/U1/MMgkTs81sXD+0xFQ6dJDA1XclgDwfkOIpIuShms82prU8/03SsAsA4SrrwezR70NL6iYpzT+blZc3HB61P2s3dVu1bYSdvsP/SlfvXakWBy0MtcqsNDVS2Dc1ii3yYRI2Xq1w8SloVV2gZ8H0RLMugSgV+lR3MY3ZAGjmrkLmMuWs4b10flLZJnmjiuY2XhVm1L9PkKVb6y/kJfY37CE0GtXzKQVxIulAGoxPn6FB2t9JoaPEGQMz75NUBLwuqrHeXbFh9LoQJdEUL0Oe7IthVafvN22tgJnRuCrcyRUnw==",
   "manifest_sig_alg": "SHA256withRSA",
-  "release_notes_bn": "• নতুন ৩য় থিম যুক্ত করা হয়েছে: টেলিপালস নেভি (ডার্ক) — ডিপ নেভি ব্যাকগ্রাউন্ড (#0B0F17), স্লেট কার্ড ও ইলেকট্রিক ব্লু অ্যাক্সেন্ট, সাথে আসরের সেটিংস ও উন্নত সিকিউরিটি আপগ্রেড",
-  "release_notes_en": "• Added 3rd theme: TelePulse Navy (Dark) with deep navy surfaces (#0B0F17), slate cards, and electric blue accents, along with Asr settings and security upgrades"
+  "release_notes_bn": "• স্লেট মিস্ট ম্যাট থিমে হোম পেজের তারিখের দুই লাইনের নিচের হিরো ব্যাকগ্রাউন্ড অ্যাপ ব্যাকগ্রাউন্ড (#121923)-এর সাথে নিখুঁতভাবে মিলিয়ে দেওয়া হয়েছে",
+  "release_notes_en": "• Blended the lower hero scene behind the two date lines seamlessly into #121923 in the Slate Mist Matte theme"
 }
