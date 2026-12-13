@@ -1,13 +1,13 @@
 {
-  "version_code": 129,
-  "version_name": "3.3.9",
-  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.9/Musafir.v3.3.9.apk",
-  "sha256": "80ff99ebce97f0d4239c2b47c2abdd0fb7e4a40c29f6bb864c3ef8f4cc9a6287",
-  "file_size_bytes": 11103704,
+  "version_code": 130,
+  "version_name": "3.3.10",
+  "apk_url": "https://github.com/MusafirDeenerSathi/musafir-data/releases/download/v3.3.10/Musafir.v3.3.10.apk",
+  "sha256": "3056b554f1ddd3572c88053d7bb4fb69ab733d987113ac9aa41c460e7f70659c",
+  "file_size_bytes": 11103791,
   "published_at": "2026-12-13",
   "force_update": false,
-  "manifest_sig": "AmNIDGRSiCX0heRY/evqlb0dYAKZxvGLCzdHrrVZzQjd8oKv1IfbPfNalINUelP8r5CDDt3Je7WPZya1k1VyFeykKGh0TazvBPgDNPcx3dFISndo4aWG/N8bbbLMUdi72XFV6GrzJFznb3u/7y5+SazBSCGXnxDJ/80W6/gw4AA72e2AWbmTaxRyZLEChNu1jQnAJ4HBgUCcs+gW1VMzbUl2cBEEjxWmb5PRlKBW9jyxEscj5sXjzbbfjr8XZ3+KZVH7Oz23t1nxDWPHpGamhhZxC0lUeXAfUWRaPL+fpwXtVOANmypsK61pmm6f8dE6OmsTtxvn4De6QL8wMqkthw==",
+  "manifest_sig": "rB8dQ8gISJY9mKaOGImHOmGli0YF6Gth6bDRrPUMy5mKRw+7emiS8j46FZZVS+YxK1Y74Ll68UcNCZRRH65S7v0u9vEOFfhEqFVErIMxIsu2RdoT029YrE2usLG+yhfWkUp/+FTd7qWxzgkS6HFp0Jfmqum4nWQH0Yz4zREID3JlBq58/t0kH6ZVTMb/XyoXeayuq7R6Pdh28CK5UuIEDRzbQzMgIHZowuFfdafnzYi6WWpxgjLbfe1X99DPC62z9cZNcAVuOzhUui8V4zCtLaUvBuhBowPYm3LQP5jVGeTyJBHno25wINwFlZVtDclAFH+MJPE/Q5gGDiQicTg+/g==",
   "manifest_sig_alg": "SHA256withRSA",
   "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
-  "release_notes_en": "• Updated to Musafir v3.3.9 with latest improvements and fixes"
+  "release_notes_en": "• Updated to Musafir v3.3.10 with latest improvements and fixes"
 }
