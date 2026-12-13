@@ -8,6 +8,6 @@
   "force_update": false,
   "manifest_sig": "AkkBjC0Hl2Qj+Eu9JAQoGLwHEdT9HEFNIZ8beJaZ9Njy6RomeVd/M2Zej5XpjqaQvpSu/jWhUB9TZyQqKx8WFi/dByvYLrMSRumIf26RrNQRR3R7YeU9lLc2QRAX+Nh9CNMugnbYocP7KyFiphwEefkLlutBRl4eZJWU4u0GhLvIIUSk5uQuAuZvVh2hxcdBk2Jmpul1Yf2+b08fyiK9JJjY0L2JhwpMlNXGAkEKL2iBk2/toAtMn2sn0N3dyCICTIivnzLxiQJtmVSr6RGin1II4PQu4lomXTj0PdGCrWNsWyJqNUXYZp1vChkbIUUximZ3tPhKhNA5CRC+IV6kNg==",
   "manifest_sig_alg": "SHA256withRSA",
-  "release_notes_bn": "• নতুন ফিচার, বাগ ফিক্স এবং পারফরম্যান্স উন্নতি যুক্ত করা হয়েছে",
-  "release_notes_en": "• Updated to Musafir v3.3.11 with latest improvements and fixes"
+  "release_notes_bn": "• ৯৯ নামের 'শুধু আরবি' অডিও (একসাথে সব ও একক প্লে) স্টুডিও-ক্লিন ভার্সনে সরাসরি অ্যাপের ভেতর অফলাইনে যুক্ত করা হয়েছে—কোনো ব্যাকগ্রাউন্ড হামিং বা নয়েজ থাকবে না",
+  "release_notes_en": "• Bundled the studio-clean Arabic-only 99 Names audio directly inside the app for instant offline Play All and single playback with zero background noise"
 }
